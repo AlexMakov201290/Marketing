@@ -1,0 +1,8 @@
+pandas==2.2.2
+missingno==0.5.2
+seaborn==0.13.2
+matplotlib==3.9.2
+phik==0.12.4
+shap==0.48.0
+catboost==1.2.8
+scikit-learn==1.7.0
